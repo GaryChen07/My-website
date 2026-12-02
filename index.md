@@ -19,3 +19,8 @@ I enjoy **music** and *learning new things*.
 ---
 
 `Hello, world!`
+
+
+## Explore More
+
+[Take a coding break: meet the Octocat and reveal a joke!](./explore.html)
